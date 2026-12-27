@@ -1,0 +1,95 @@
+.pf-score { font-size: 13px; }
+.score-tools, .score-check {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.score-tools .btn { padding-inline: 10px; height: 33px; }
+.score-editor {
+  position: relative;
+  margin: 12px 0;
+  border: 1px solid #393d46;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--bg);
+}
+.score-editor:focus-within { border-color: var(--accent); }
+.score-editor pre, .score-editor textarea {
+  margin: 0;
+  padding: 11px 9px;
+  font: 14px/25px var(--mono);
+}
+.score-editor pre {
+  position: absolute;
+  width: 49px;
+  text-align: right;
+  color: #888f9a;
+  font-size: 11px;
+  user-select: none;
+  pointer-events: none;
+}
+.score-editor pre > * { display: block; }
+.score-editor mark { background: none; color: #ffb252; font-weight: bold; }
+.score-editor textarea {
+  display: block;
+  width: calc(100% - 49px);
+  margin-left: 49px;
+  height: 258px;
+  border: 0;
+  border-left: 1px solid var(--line);
+  resize: none;
+  outline: none;
+  color: var(--text);
+  background: transparent;
+  caret-color: var(--accent);
+  tab-size: 4;
+}
+.score-strip {
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+  gap: 3px;
+}
+.score-strip span {
+  display: grid;
+  background: #282b32;
+  gap: 1px;
+  overflow: hidden;
+  border-radius: 3px;
+}
+.score-strip span:nth-child(4n+5) { margin-left: 3px; }
+.score-strip i { height: 3px; }
+.score-strip .filled { background: var(--ink); }
+.score-strip .score-current { outline: 1px solid white; outline-offset: 1px; }
+.score-check {
+  justify-content: space-between;
+  margin-block: 6px;
+  color: var(--accent);
+  min-height: 28px;
+}
+.score-check:has(button:not([hidden])) { color: #ffb252; }
+.score-check button {
+  flex: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding-block: 5px;
+}
+#score-help { line-height: 1.85; }
+#score-help code { font: 13px var(--mono); color: var(--text); white-space: nowrap; }
+.score-warning { border-top: 1px solid var(--line); padding-top: 12px; margin-top: 12px; }
+.pf-score [data-listen] { margin-right: auto; }
+.pf-score [data-listen][aria-pressed=true] { color: var(--accent); }
+
+@media (max-width: 460px) {
+  .pf-score { font-size: 12px; }
+  .pf-score .modal-actions, .score-tools {
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+  .pf-score .btn {
+    padding-inline: 7px;
+    gap: 5px;
+    font-size: 12px;
+  }
+  .score-tools svg { display: none; }
+  .score-editor textarea { font-size: 16px; }
+}

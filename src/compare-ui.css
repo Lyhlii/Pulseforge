@@ -1,0 +1,57 @@
+.cmp-from, .cmp-from>*, .cmp-quick, .cmp-actions { display: flex; align-items: center; gap: 8px; }
+.cmp-from { gap: 20px; font-size: 13px; color: var(--muted); justify-content: space-between; }
+.cmp-from>* { min-width: 0; width: 50%; white-space: nowrap; }
+.cmp-from strong { font-size: 17px; color: var(--text); overflow: hidden; text-overflow: ellipsis; }
+.cmp-from select { flex: 1; }
+.cmp-quick { margin-block: 15px 8px; }
+.cmp-quick .btn { font-size: 12px; height: 31px; }
+.cmp-help, .cmp-summary { font-size: 13px; margin: 0; color: #b7bdc8; line-height: 1.65; }
+.cmp-summary { color: #cdd1d9; margin: 13px 0; }
+.cmp-matrix { display: grid; --cols: 72px repeat(8, minmax(0, 1fr)) 78px; grid-template-columns: var(--cols); align-items: center; gap: 5px; margin: 8px 0 16px; }
+.cmp-matrix>div { display: grid; gap: inherit; grid-column: 1/-1; grid-template-columns: var(--cols); }
+.cmp-matrix>span { font-size: 12px; text-align: center; color: var(--muted); }
+.cmp-matrix button { min-height: 30px; border-radius: 6px; font: 13px var(--mono); color: var(--ink,var(--muted)); }
+.cmp-matrix [data-row], .cmp-matrix [data-col="8"] { font-family: var(--sans); font-weight: 600; }
+.cmp-matrix button:disabled { opacity: .7; }
+.cmp-matrix .cmp-cell { background: color-mix(in srgb,var(--ink) 10%,#1a1b22); border: 1px solid color-mix(in srgb,var(--ink) 12%,transparent); height: clamp(32px,4.2vh,41px); }
+.cmp-matrix .cmp-cell:disabled { background: #22242b; color: #a7abbb; border-color: transparent; }
+.cmp-matrix [aria-pressed=true] { color: #10191a; background: var(--ink,var(--accent)); }
+.cmp-matrix [aria-pressed=mixed] { background: color-mix(in srgb,var(--ink,var(--accent)) 20%,#1a1b22); }
+.cmp-matrix [data-col][aria-pressed=mixed] { color: var(--accent); }
+.cmp-matrix .cmp-live { box-shadow: inset 0 -3px 0 var(--accent); }
+.cmp-matrix .cmp-live[aria-pressed=true] { box-shadow: inset 0 -3px 0 white; }
+.cmp-matrix button:not(:disabled):hover, .cmp-settings button:not(:disabled):hover { filter: brightness(1.25); outline: solid 1px var(--ink,var(--accent)); }
+.cmp-settings { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 7px; }
+.cmp-settings button { font-size: 12px; padding: 8px 10px; text-align: left; color: #d3d9df; border: 1px solid #383b43; background: #23252c; border-radius: 7px; line-height: 1.5; }
+.cmp-settings span { display: block; font-size: 11px; color: #a6acb6; white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+.cmp-settings [aria-pressed=true], .cmp-settings [aria-pressed=true] span { color: var(--accent); background: #24352f; border-color: #83d5aa80; }
+.cmp-pos { height: 3px; border-radius: 3px; margin-bottom: 14px; background: linear-gradient(90deg, var(--accent) var(--pos,0%),var(--line) 0%); }
+.cmp-actions .field { font-size: 13px; min-height: 36px; }
+@media (max-width: 740px) {
+  .cmp-matrix { --cols: 46px repeat(8,minmax(0,1fr)) 46px; gap: 4px; }
+  .cmp-settings { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .cmp-actions, .cmp-quick { gap: 6px; flex-wrap: wrap; }
+  .cmp-actions .btn, .cmp-actions .field { padding-inline: 8px; }
+  .cmp-actions .segmented button { padding-inline: 7px; }
+}
+@media (max-width: 530px) {
+  .cmp-matrix { --cols: 34px repeat(8,minmax(0,1fr)) 34px; gap: 3px; }
+  .cmp-matrix button, .cmp-quick .btn, .cmp-actions .btn, .cmp-actions .field, .cmp-actions .segmented button,
+  .cmp-summary, .cmp-help { font-size: 12px; }
+  .cmp-matrix .cmp-cell { border-radius: 4px; }
+  .cmp-from { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .cmp-from>* { width: 100%; }
+  .cmp-quick { margin-top: 10px; }
+  .cmp-quick .btn { padding-inline: 7px; flex: 1; }
+  .cmp-settings { gap: 5px; }
+  .cmp-settings button { padding: 6px; }
+  .cmp-actions .flex-gap { display: none; }
+  .cmp-actions .btn.primary { width: 100%; margin-top: 4px; }
+  .cmp-actions .field { flex: 1; }
+}
+@media (max-width: 380px) {
+  .cmp-matrix { --cols: 28px repeat(8,minmax(0,1fr)) 28px; gap: 2px; }
+  .cmp-actions .btn, .cmp-quick .btn, .cmp-actions .segmented button { padding-inline: 4px; }
+  .cmp-actions .field { padding-inline: 1px; }
+  .cmp-actions .btn svg { display: none; }
+}

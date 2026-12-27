@@ -1,0 +1,180 @@
+.pf-export [hidden] { display: none !important; }
+.pf-export fieldset {
+  display: grid;
+  gap: 16px;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.pf-export fieldset[disabled] { opacity: .65; }
+.pfe-formats, .pfe-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+.pfe-formats label {
+  cursor: pointer;
+  position: relative;
+}
+.pfe-formats input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: inherit;
+}
+.pfe-formats span {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  padding: 11px 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+}
+.pfe-formats svg {
+  margin-bottom: 3px;
+  color: var(--muted);
+}
+.pfe-formats b { letter-spacing: .04em; }
+.pfe-formats small {
+  font-size: 12px;
+  color: var(--muted);
+}
+.pfe-formats input:hover + span { border-color: var(--muted); }
+.pfe-formats input:checked + span {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: rgb(173 255 214 / .06);
+}
+.pfe-formats input:checked + span svg { color: inherit; }
+.pfe-formats input:focus-visible + span {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+.pfe-row {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+}
+.pfe-range:has(.pfe-loops[hidden]) { grid-template-columns: minmax(0, 1fr); }
+.pfe-control {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.pfe-control .field {
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  color: var(--text);
+  font-size: 14px;
+}
+.pfe-filename { position: relative; }
+.pfe-filename .field { padding-right: 68px; }
+.pfe-ext {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font: 13px var(--mono);
+  pointer-events: none;
+}
+.pfe-checks {
+  display: grid;
+  min-height: 40px;
+  align-content: center;
+  gap: 6px;
+}
+.pfe-checks label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 22px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.pfe-checks input {
+  margin: 0;
+  width: 17px;
+  height: 17px;
+  accent-color: var(--accent);
+  cursor: inherit;
+}
+.pfe-info:not(:has(.pfe-summary:empty)) {
+  background: var(--bg);
+  border-radius: 10px;
+  margin-top: 20px;
+  padding: 14px 16px;
+}
+.pfe-summary {
+  color: var(--accent);
+  font: 500 13px/1.6 var(--mono);
+}
+.pfe-detail { display: flex; align-items: center; gap: 16px; }
+.pfe-meta { min-width: 0; }
+.pfe-cover {
+  width: 31%;
+  flex-shrink: 0;
+  aspect-ratio: 2;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.pfe-cover svg { display: block; }
+.pfe-title {
+  display: block;
+  font-size: 19px;
+  letter-spacing: -.025em;
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 4px;
+}
+.pfe-detail:has(.pfe-cover:not([hidden])) { margin-bottom: 12px; }
+.pfe-hint, .pfe-error {
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.pfe-hint {
+  color: var(--muted);
+  margin-top: 4px;
+}
+.pfe-error:not(:empty) {
+  margin-top: 14px;
+  color: #ff9a86;
+}
+.pf-export progress {
+  display: block;
+  width: 100%;
+  height: 6px;
+  margin-top: 14px;
+  accent-color: var(--accent);
+}
+.pf-export .modal-actions a { text-decoration: none; }
+@media (max-width: 490px) {
+  .pfe-formats { gap: 6px; }
+  .pfe-formats span { padding: 10px 0; gap: 2px; }
+  .pfe-row { gap: 8px; }
+  .pfe-summary { font-size: 12px; }
+  .pfe-detail { gap: 10px; }
+  .pfe-cover { width: 27%; aspect-ratio: 1.3; }
+  .pfe-title { font-size: 16px; margin-bottom: 1px; }
+}
+@media (max-width: 400px) {
+  .pfe-formats input[value=html]+span small { font-size: 0; }
+  .pfe-formats input[value=html]+span small::after { content: '播放器'; font-size: 11px; }
+  .pfe-detail:has(.pfe-cover:not([hidden])) .pfe-summary { font-size: 11px; }
+}
+@media (max-width: 360px) {
+  .pfe-formats { gap: 4px; }
+  .pfe-formats small { font-size: 11px; }
+  .pfe-formats b { font-size: 13px; }
+  .pfe-checks label { gap: 5px; font-size: 12px; }
+  .pfe-info:not(:has(.pfe-summary:empty)) { padding: 10px; }
+}

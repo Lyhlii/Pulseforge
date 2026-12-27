@@ -1,0 +1,206 @@
+.pf-stage {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  color: var(--text);
+}
+
+.pf-stage-view {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #070811;
+}
+
+.pf-stage canvas {
+  display: block;
+  width: min(100%, max(264px, calc((100dvh - 196px) * 16 / 9)));
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.pf-stage-tools,
+.pf-stage-switch {
+  display: flex;
+  align-items: center;
+}
+
+.pf-stage-tools {
+  gap: 12px;
+}
+
+.pf-stage-play.btn {
+  padding: 0;
+  width: 40px;
+  height: 40px;
+}
+
+.pf-stage-count {
+  color: var(--muted);
+  font: 13px var(--mono, monospace);
+  white-space: pre;
+}
+
+.pf-stage-switch {
+  margin-inline: auto;
+  padding: 4px;
+  background: #090a0f99;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  gap: 4px;
+}
+
+.pf-stage-switch button {
+  background: transparent;
+  border: 0;
+  color: var(--muted);
+  border-radius: 7px;
+  padding: 7px clamp(12px, 2.4vw, 32px);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.pf-stage-switch button:hover {
+  color: var(--text);
+}
+
+.pf-stage-switch button[aria-pressed=true] {
+  color: var(--accent);
+  background: #adffd61a;
+}
+
+.pf-stage .pf-stage-record::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ff7364;
+  flex: none;
+}
+
+.pf-stage-record.btn[aria-pressed=true] {
+  color: #ffb9b1;
+  background: #69262c80;
+  border-color: #ad4b55;
+}
+
+.pf-stage .pf-stage-record[aria-pressed=true]::before {
+  border-radius: 2px;
+}
+
+.pf-stage-timer,
+.pf-stage-status {
+  display: flex;
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  max-width: calc(100% - 24px);
+  padding: 8px 12px;
+  align-items: center;
+  background: #101114e6;
+  border-radius: 9px;
+  font-size: 13px;
+  gap: 10px;
+}
+
+.pf-stage-timer {
+  font: bold 13px var(--mono, monospace);
+  color: #ffafa3;
+  white-space: pre;
+  font-variant-numeric: tabular-nums;
+}
+
+.pf-stage-status a {
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.pf-stage-status button {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 18px;
+  cursor: pointer;
+  padding: 2px;
+}
+
+.pf-stage [hidden] {
+  display: none;
+}
+
+.pf-stage:fullscreen {
+  background: #070811;
+  place-items: center;
+  position: relative;
+}
+
+.pf-stage:fullscreen canvas {
+  width: min(100vw, calc(100dvh * 16 / 9));
+}
+
+.pf-stage:fullscreen .pf-stage-view {
+  border-radius: 0;
+}
+
+.pf-stage:fullscreen .pf-stage-tools {
+  position: absolute;
+  bottom: max(14px, env(safe-area-inset-bottom));
+  width: min(850px, 96vw);
+  border-radius: 16px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  background: #101114ed;
+}
+
+.pf-stage-idle:fullscreen {
+  cursor: none;
+}
+
+.pf-stage-idle:fullscreen .pf-stage-tools:not(:has(:focus-visible)) {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (max-width: 860px) {
+  .pf-stage-tools {
+    gap: 8px;
+  }
+
+  .pf-stage-count {
+    display: none;
+  }
+
+  .pf-stage-save.btn {
+    padding: 0;
+    width: 36px;
+    height: 36px;
+  }
+
+  .pf-stage-save span {
+    display: none;
+  }
+}
+
+@media (max-width: 610px) {
+  .pf-stage-tools {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .pf-stage-switch {
+    width: 100%;
+    order: -1;
+  }
+
+  .pf-stage-switch button {
+    flex: 1;
+    padding-inline: 5px;
+  }
+
+  .pf-stage-record.btn {
+    font-size: 12px;
+    padding-inline: 8px;
+  }
+}

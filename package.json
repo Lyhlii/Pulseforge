@@ -1,0 +1,34 @@
+{
+  "name": "pulseforge-studio",
+  "version": "1.0.0",
+  "description": "An offline eight-track groovebox with an arrangement editor and WAV/MIDI export.",
+  "type": "module",
+  "types": "./src/core.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/core.d.ts",
+      "import": "./src/core.js"
+    }
+  },
+  "files": ["src", "scripts", "browser/launch.js", "examples", "docs", "licenses", "LICENSE", "THIRD_PARTY.md", "README.en.md"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "release": "node scripts/release.mjs",
+    "dev": "node scripts/dev.mjs",
+    "test": "node --test test/*.test.js",
+    "test:browser": "npm run build && node --test --test-concurrency=1 browser/*.test.js",
+    "check": "npm test && npm run test:browser"
+  },
+  "devDependencies": {
+    "@fontsource-variable/space-grotesk": "6.0.1",
+    "@fontsource/ibm-plex-mono": "6.0.1",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.2",
+    "lucide": "1.96.0",
+    "playwright": "1.66.1"
+  }
+}

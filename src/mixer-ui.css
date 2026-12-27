@@ -1,0 +1,228 @@
+.pfx-desk {
+  container-type: inline-size;
+  --ink: var(--accent);
+  --groove: #373c45;
+  --surface: #14161b;
+  color: var(--text);
+}
+.pfx-toolbar, .pfx-tools, .pfx-meter, .pfx-help, .pfx-row, .pfx-switches {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.pfx-toolbar { flex-wrap: wrap; gap: 12px; }
+.pfx-tools { margin-left: auto; }
+.pfx-tools .pfx-clear { font-size: 12px; margin-left: 4px; }
+.pfx-meter {
+  flex: 1 1 174px;
+  max-width: 410px;
+  gap: 10px;
+  font-size: 12px;
+}
+.pfx-scale {
+  position: relative;
+  flex: 1;
+  height: 9px;
+  border-radius: 2px;
+  background: var(--groove);
+  mask: repeating-linear-gradient(to right, #000 0 5px, transparent 5px 7px);
+}
+.pfx-fill {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #5fcdb3, #abffac 79%, #facf63 88% 94%, #ff8565 96%);
+  clip-path: inset(0 100% 0 0);
+}
+.pfx-db {
+  min-width: 10ch;
+  text-align: right;
+  font: 12px var(--mono);
+}
+.pfx-help, .pfx-routing {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+.pfx-help { justify-content: space-between; margin: 14px 0 8px; }
+.pfx-routing { margin: 10px 0 0; }
+.pfx-scroll-note { display: none; }
+.pfx-bank {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(88px, 1fr));
+  gap: 7px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  scrollbar-color: #505763 transparent;
+}
+.pfx-channel {
+  scroll-snap-align: start;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--ink);
+  border-radius: 9px;
+  padding: 10px 8px;
+  min-width: 0;
+}
+.pfx-name {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--ink);
+  padding-bottom: 10px;
+}
+.pfx-name span { font: 11px var(--mono); color: var(--muted); }
+.pfx-switches { gap: 4px; }
+.pfx-switches button {
+  flex: 1;
+  min-width: 0;
+  height: 34px;
+  padding: 0;
+  background: #23262e;
+  border: 1px solid #363a43;
+  border-radius: 6px;
+  color: #c6cbd3;
+  font: bold 13px var(--mono);
+  cursor: pointer;
+}
+.pfx-switches button:hover { border-color: var(--muted); }
+.pfx-switches [aria-pressed="true"] { color: #141519; border-color: transparent; }
+.pfx-switches [data-switch="mute"][aria-pressed="true"] { background: #ff916f; }
+.pfx-switches [data-switch="solo"][aria-pressed="true"] { background: #ffda7c; }
+.pfx-bank .pfx-quiet { --ink: #9da3af !important; }
+.pfx-quiet .pfx-name { text-decoration: line-through; }
+
+/* The native range handles dragging, keyboard input and screen readers.
+   The rail is inset by half the native thumb size to align both endpoints. */
+.pfx-control { display: block; min-width: 0; }
+.pfx-channel .pfx-control { margin-bottom: 6px; }
+.pfx-row { font-size: 12px; color: var(--muted); justify-content: space-between; }
+.pfx-value { color: var(--text); font: 12px var(--mono); white-space: nowrap; }
+.pfx-rail { position: relative; display: block; height: 28px; border-radius: 4px; }
+.pfx-groove {
+  position: absolute;
+  inset: calc(50% - 2px) 6px auto;
+  height: 4px;
+  background: linear-gradient(to right, var(--ink) var(--pos), var(--groove) var(--pos));
+  border-radius: 4px;
+}
+.pfx-pan .pfx-groove {
+  background:
+    linear-gradient(90deg, var(--groove) min(50%, var(--pos)), var(--ink) min(50%, var(--pos))
+      max(50%, var(--pos)), var(--groove) max(50%, var(--pos)));
+}
+.pfx-pan .pfx-groove::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  inset-block: -2px;
+  width: 1px;
+  background: #bac0cc;
+}
+.pfx-groove::after {
+  content: "";
+  position: absolute;
+  left: var(--pos);
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--ink);
+  box-shadow: 0 1px 5px #0007;
+}
+.pfx-control .pfx-rail input[type="range"] {
+  appearance: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  touch-action: none;
+}
+.pfx-control input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 12px;
+  height: 12px;
+}
+.pfx-control input[type="range"]::-moz-range-thumb { width: 12px; height: 12px; border: 0; }
+.pfx-control .pfx-rail:has(:focus-visible), .pfx-switches button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.pfx-rail:hover .pfx-groove::after { filter: brightness(1.15); }
+.pfx-volume .pfx-rail {
+  height: clamp(112px, 21vh, 194px);
+  margin-top: 4px;
+}
+.pfx-volume .pfx-rail::before {
+  content: "";
+  position: absolute;
+  inset: 11px 6% 10px;
+  background:
+    repeating-linear-gradient(to bottom, #535a65 0 1px, transparent 1px calc((100% - 1px) / 4)),
+    repeating-linear-gradient(to bottom, #343941 0 1px, transparent 1px calc((100% - 1px) / 20))
+      center / 64% 100% no-repeat;
+}
+.pfx-volume .pfx-groove {
+  inset: 11px calc(50% - 3px);
+  height: auto;
+  background: linear-gradient(to top, var(--ink) var(--pos), #090a0d var(--pos));
+  box-shadow: 0 0 0 4px var(--surface);
+}
+.pfx-volume .pfx-groove::after {
+  top: calc(100% - var(--pos));
+  left: 50%;
+  width: 36px;
+  height: 22px;
+  border: 1px solid #0a0c10;
+  border-radius: 4px;
+  background: linear-gradient(to bottom, #59606c, #363b45 42%, #181a20 43% 46%,
+              var(--ink) 46% 55%, #1b1c22 55% 60%, #393d47 60%, #292c33);
+  box-shadow: inset 0 1px 0 #ffffff35, 0 2px 6px #000a;
+}
+.pfx-volume .pfx-rail input[type="range"] {
+  writing-mode: vertical-lr;
+  direction: rtl;
+  cursor: ns-resize;
+}
+.pfx-volume input[type="range"]::-webkit-slider-thumb { width: 36px; height: 22px; }
+.pfx-volume input[type="range"]::-moz-range-thumb { width: 36px; height: 22px; }
+.pfx-bus {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px 26px;
+  border-radius: 9px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  margin-top: 10px;
+  padding: 12px 14px 5px;
+}
+.pfx-bus .pfx-value { color: var(--ink); }
+.pfx-bus .pfx-row { color: var(--text); }
+.pfx-bus .pfx-rail { height: 32px; }
+@container (width < 753px) {
+  .pfx-scroll-note { display: inline; }
+  .pfx-reset-note { display: none; }
+  .pfx-bank { padding-bottom: 6px; }
+  .pfx-bus { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 18px; }
+}
+@container (width < 530px) {
+  .pfx-toolbar { gap: 8px; }
+  .pfx-tools { margin-left: 0; width: 100%; }
+  .pfx-tools .pfx-clear { margin-left: auto; }
+  .pfx-meter { gap: 6px; }
+  .pfx-bus { padding-inline: 8px; }
+  .pfx-volume .pfx-rail { height: 118px; }
+}
+@media (forced-colors: active) {
+  .pfx-rail .pfx-groove, .pfx-volume .pfx-rail::before { display: none; }
+  .pfx-control .pfx-rail input[type="range"] { opacity: 1; appearance: auto; }
+  .pfx-switches [aria-pressed="true"] { outline: 2px solid Highlight; }
+}

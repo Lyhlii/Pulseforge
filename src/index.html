@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101114">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-__HASH__'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src blob:; form-action 'none'; base-uri 'none'">
+  <title>Pulseforge · 脉冲工坊</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23121417' rx='10'/%3E%3Cpath d='M4 20h6L16 5l7 30 6-15h7' fill='none' stroke='%23a1ffd1' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <style>/*__STYLE__*/</style>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <h1 class="brand">
+        <svg viewBox="0 0 42 36" width="40" height="36" fill="none" stroke="currentColor" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 19h5L13 6l6 24 6-24 5 13h8"/>
+        </svg>Pulseforge
+      </h1>
+      <span class="sep"></span>
+      <button class="btn ghost" id="library" data-open="library"><i data-icon="FolderOpen"></i>工程库</button>
+      <button class="btn ghost learn-btn" data-open="lesson"><i data-icon="Music2" data-size="16"></i>入门练习</button>
+      <span id="sync-label" class="sync-state"></span>
+      <div class="flex-gap"></div>
+      <button class="icon-btn minor" id="undo" aria-label="撤销" title="撤销 (Ctrl + Z)"><i data-icon="Undo2"></i></button>
+      <button class="icon-btn minor" id="redo" aria-label="重做" title="重做 (Ctrl + Shift + Z)"><i data-icon="Redo2"></i></button>
+      <span class="sep"></span>
+      <button class="icon-btn" data-open="shortcuts" aria-label="快捷键与帮助" title="快捷键与帮助 (?)"><i data-icon="Keyboard" data-size="20"></i></button>
+      <button class="btn ghost collapse-text" data-open="stage" aria-label="现场视图" title="现场视图"><i data-icon="MonitorPlay"></i><span>现场视图</span></button>
+      <button class="btn collapse-text" id="save" aria-label="保存工程" title="保存到工程库 (Ctrl + S)"><i data-icon="Save" data-size="16"></i><span>保存</span></button>
+      <button class="btn primary" data-open="export"><i data-icon="Download" data-size="16"></i>导出</button>
+    </div>
+  </header>
+  <main class="wrap workspace">
+    <section class="deck panel" aria-label="播放控制">
+      <div class="transport">
+        <button id="play" aria-label="播放" title="播放 / 暂停 (空格)"><i data-icon="Play" data-size="21"></i></button>
+        <button id="stop" aria-label="停止" title="停止并回到开头 (Enter)"><i data-icon="Square" data-size="15"></i></button>
+        <button id="record" aria-label="录制打击垫" title="量化录制键盘打击垫 (R)" aria-pressed="false"><i data-icon="Circle" data-size="15"></i></button>
+      </div>
+      <div class="segmented" role="group" aria-label="播放模式">
+        <button id="loop" title="重复播放当前片段"><i data-icon="Repeat2" data-size="16"></i>单段</button>
+        <button id="song" title="按编曲顺序循环播放"><i data-icon="ListMusic" data-size="16"></i>编曲</button>
+      </div>
+      <span class="v-rule"></span>
+      <div class="tempo twister">
+        <div><label for="bpm">BPM</label><input id="bpm" type="number" step="1" min="40" max="240" inputmode="numeric"></div>
+        <div class="nudges"><button data-nudge="1" aria-label="加快速度"><i data-icon="ChevronUp" data-size="14"></i></button><button data-nudge="-1" aria-label="减慢速度"><i data-icon="ChevronDown" data-size="14"></i></button></div>
+      </div>
+      <div class="twister swing">
+        <div><label for="swing">摇摆</label><span><input id="swing" type="number" step="1" min="0" max="70" inputmode="numeric">%</span></div>
+        <div class="nudges"><button data-nudge="1" aria-label="增加摇摆"><i data-icon="ChevronUp" data-size="14"></i></button><button data-nudge="-1" aria-label="减少摇摆"><i data-icon="ChevronDown" data-size="14"></i></button></div>
+      </div>
+      <div class="key-field">
+        <label for="key">调性</label><div><select id="key" title="根音控制生成和和弦，保留已有音符"></select><i data-icon="ChevronDown" data-size="12"></i>
+        <select id="scale" aria-label="音阶"><option value="minor">小调</option><option value="major">大调</option><option value="pentatonic">五声</option><option value="dorian">多利亚</option></select><i data-icon="ChevronDown" data-size="12"></i></div>
+      </div>
+      <span class="v-rule"></span>
+      <button class="wave-box" data-open="stage" title="查看实时频谱与动态封面" aria-label="实时波形，打开现场视图">
+        <canvas id="wave"></canvas>
+      </button>
+      <div class="master-box">
+        <button id="sound" class="icon-btn" aria-label="总静音"><i data-icon="Volume2" data-size="20"></i></button>
+        <input id="master" class="line-slider" aria-label="总音量" min="0" max="100" step="1" type="range">
+        <output for="master" id="master-val"></output>
+      </div>
+      <button class="btn" data-open="mixer"><i data-icon="SlidersVertical" data-size="16"></i>混音台</button>
+    </section>
+    <div class="workbody">
+      <section id="sequencer" class="panel" aria-labelledby="seq-title">
+        <div class="seq-head">
+          <h2 id="seq-title">步进音序器</h2>
+          <div id="patterns" role="group" aria-label="选择片段"></div>
+          <div class="flex-gap"></div>
+          <div class="seq-tools">
+            <button class="icon-btn" id="copy-pattern" aria-label="复制片段" title="复制到其他片段"><i data-icon="Copy" data-size="16"></i></button>
+            <button class="icon-btn" id="clear" aria-label="清空片段" title="清空当前片段，可撤销"><i data-icon="Eraser"></i></button>
+            <button class="btn dice" data-open="generate"><i data-icon="Sparkles" data-size="16"></i>生成</button>
+          </div>
+        </div>
+        <div id="beat-pages" role="group" aria-label="显示步数" hidden></div>
+        <div class="matrix-scroll">
+          <div id="matrix" aria-label="八轨十六步" role="group"></div>
+        </div>
+        <div class="seq-foot">
+          <div class="grid-help"><span>点按或拖动绘制</span><b>·</b><span>右键编辑音符</span></div>
+          <div class="flex-gap"></div>
+          <button class="btn ghost" id="shift-left" aria-label="轨道左移一步" title="当前轨道左移一步"><i data-icon="ArrowLeft" data-size="15"></i></button>
+          <button class="btn ghost" id="shift-right" aria-label="轨道右移一步" title="当前轨道右移一步"><i data-icon="ArrowRight" data-size="15"></i></button>
+          <span class="sep"></span>
+          <button class="btn ghost" data-open="score" title="文本乐谱 (T)"><i data-icon="FileMusic" data-size="16"></i>乐谱</button>
+          <button class="btn ghost" data-open="perform" title="演奏键盘与 MIDI 输入 (P)"><i data-icon="AudioLines" data-size="17"></i>演奏</button>
+          <button class="btn ghost" data-open="step"><i data-icon="Piano" data-size="17"></i>音符编辑器</button>
+        </div>
+      </section>
+      <aside class="right-stack">
+        <article class="cover panel">
+          <div id="art"></div>
+          <button id="cover-open" data-open="library" title="浏览预设">
+            <span id="genre"></span>
+            <span id="project-name"></span>
+          </button>
+          <button id="rename" aria-label="重命名工程" title="重命名工程"><i data-icon="Pencil" data-size="14"></i></button>
+          <div class="prev-next">
+            <button id="prev" title="上一个预设" aria-label="上一个预设"><i data-icon="ChevronLeft" data-size="16"></i></button>
+            <button id="next" title="下一个预设" aria-label="下一个预设"><i data-icon="ChevronRight" data-size="16"></i></button>
+          </div>
+        </article>
+        <section class="voice panel" id="voice" aria-label="轨道音色"></section>
+      </aside>
+      <section class="panel arrange-strip">
+        <div class="arrange-head">
+          <h2>编曲</h2><span class="arrange-info" id="chain-duration"></span>
+          <div class="flex-gap"></div>
+          <button class="btn ghost" data-open="arrange"><i data-icon="Pencil" data-size="14"></i>编辑编曲</button>
+        </div>
+        <div class="chain-scroll" id="chain" role="group" aria-label="播放顺序"></div>
+      </section>
+    </div>
+    <footer><span><i data-icon="HardDrive" data-size="14"></i>本地运行 · 音乐留在你的设备</span><button data-open="lesson"><i data-icon="Music2" data-size="14"></i>入门练习</button><span class="version">PULSEFORGE &nbsp; / &nbsp; 1.0</span></footer>
+  </main>
+  <dialog id="dialog" aria-labelledby="modal-heading">
+    <div class="modal-head"><h2 id="modal-heading"></h2><button class="icon-btn" id="close" aria-label="关闭"><i data-icon="X" data-size="20"></i></button></div>
+    <div id="modal-body"></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript>需要在浏览器中启用 JavaScript 才能使用脉冲工坊。</noscript>
+  <script>/*__SCRIPT__*/</script>
+  <!--__NOTICES__-->
+</body>
+</html>

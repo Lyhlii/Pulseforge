@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-__HASH__'; style-src 'unsafe-inline'; img-src data:; form-action 'none'; base-uri 'none'">
+  <title>Pulseforge Player</title>
+  <style>/*__STYLE__*/</style>
+</head>
+<body>
+  <main>
+    <header><span id="brand"></span><button id="remix" title="下载当前曲目的原始工程，在 Pulseforge 中继续编辑">下载工程</button></header>
+    <div id="cover" aria-hidden="true"></div>
+    <section>
+      <h1 dir="auto"></h1>
+      <div id="subtitle"></div>
+      <input id="seek" aria-label="播放位置" type="range" min="0" max="15" step="1" value="0">
+      <div class="row"><output id="time">0:00</output><span id="bar"></span><span id="duration"></span></div>
+      <div class="controls">
+        <button id="prev" aria-label="上一首" title="上一首" hidden></button>
+        <button id="rewind" aria-label="回到开头"></button>
+        <button id="play" aria-label="播放"></button>
+        <button id="loop" aria-label="循环播放" aria-pressed="true" title="循环播放"></button>
+        <button id="next" aria-label="下一首" title="下一首" hidden></button>
+      </div>
+      <p class="label">混音 · 点击轨道静音或开启</p>
+      <div id="tracks"></div>
+      <div class="bottom"><button id="reset">恢复原混音</button><span id="volume"></span><input id="master" aria-label="播放音量" type="range" min="0" max="100"></div>
+      <p id="error" role="alert"></p>
+    </section>
+    <aside id="collection" hidden>
+      <div class="kicker" id="summary"></div>
+      <h2 id="album" dir="auto"></h2>
+      <nav id="playlist" aria-label="专辑曲目"></nav>
+    </aside>
+  </main>
+  <footer>OFFLINE PLAYER &nbsp; / &nbsp; PULSEFORGE</footer>
+  <script type="application/json" id="packet">@@PULSEFORGE_DATA@@</script>
+  <script>/*__SCRIPT__*/</script>
+  <!--__NOTICES__-->
+</body>
+</html>

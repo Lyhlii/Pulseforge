@@ -1,0 +1,60 @@
+name: Pulseforge CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pulseforge-ci-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Node 22 on ${{ matrix.os }} · ${{ matrix.browser }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            browser: Chromium
+            channel: ''
+          - os: windows-latest
+            browser: Chrome
+            channel: chrome
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: Install Playwright Chromium and system libraries
+        if: runner.os == 'Linux'
+        run: npx playwright install --with-deps chromium
+      - name: Build and run browser tests
+        env:
+          PF_BROWSER: ${{ matrix.channel }}
+        run: npm run test:browser
+      - name: Compare two builds from the same checkout
+        shell: bash
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { createHash } from 'node:crypto';
+          import { readFile } from 'node:fs/promises';
+          import { bundle } from './scripts/build.mjs';
+
+          const digest = data => createHash('sha256').update(data).digest('hex');
+          const first = digest(await readFile('dist/Pulseforge.html'));
+          assert.equal(digest(await bundle()), first, 'Rebuild changed the offline HTML');
+          console.log(first, 'dist/Pulseforge.html');
+          JS

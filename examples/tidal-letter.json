@@ -1,0 +1,2968 @@
+{
+  "version": 1,
+  "title": "潮汐来信",
+  "bpm": 128,
+  "swing": 5,
+  "root": 6,
+  "scale": "pentatonic",
+  "master": 0.86,
+  "delay": 0.36,
+  "reverb": 0.39,
+  "cutoff": 0.94,
+  "tracks": [
+    {
+      "volume": 0.91,
+      "pan": 0,
+      "mute": false,
+      "solo": false,
+      "tune": -2,
+      "decay": 0.35,
+      "tone": 0.6,
+      "send": 0
+    },
+    {
+      "volume": 0.86,
+      "pan": -0.03,
+      "mute": false,
+      "solo": false,
+      "tune": 0,
+      "decay": 0.52,
+      "tone": 0.66,
+      "send": 0.31
+    },
+    {
+      "volume": 0.79,
+      "pan": -0.22,
+      "mute": false,
+      "solo": false,
+      "tune": 2,
+      "decay": 0.25,
+      "tone": 0.59,
+      "send": 0.12
+    },
+    {
+      "volume": 0.66,
+      "pan": 0.38,
+      "mute": false,
+      "solo": false,
+      "tune": 0,
+      "decay": 0.54,
+      "tone": 0.5,
+      "send": 0.48
+    },
+    {
+      "volume": 0.89,
+      "pan": 0,
+      "mute": false,
+      "solo": false,
+      "tune": 0,
+      "decay": 0.36,
+      "tone": 0.45,
+      "send": 0.02
+    },
+    {
+      "volume": 0.94,
+      "pan": -0.13,
+      "mute": false,
+      "solo": false,
+      "tune": 0,
+      "decay": 0.52,
+      "tone": 0.7,
+      "send": 0.38
+    },
+    {
+      "volume": 0.63,
+      "pan": 0.05,
+      "mute": false,
+      "solo": false,
+      "tune": 0,
+      "decay": 0.45,
+      "tone": 0.46,
+      "send": 0.4
+    },
+    {
+      "volume": 0.86,
+      "pan": 0.16,
+      "mute": false,
+      "solo": false,
+      "tune": 0,
+      "decay": 0.71,
+      "tone": 0.47,
+      "send": 0.58
+    }
+  ],
+  "patterns": [
+    {
+      "lanes": [
+        [
+          {
+            "note": 36,
+            "velocity": 1,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 36,
+            "velocity": 0.83,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 36,
+            "velocity": 0.94,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 36,
+            "velocity": 0.66,
+            "length": 1,
+            "chance": 0.77,
+            "ratchet": 1
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 38,
+            "velocity": 0.3,
+            "length": 1,
+            "chance": 0.42,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 38,
+            "velocity": 1,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 38,
+            "velocity": 0.34,
+            "length": 1,
+            "chance": 0.43,
+            "ratchet": 1
+          }
+        ],
+        [
+          {
+            "note": 42,
+            "velocity": 0.72,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.53,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 42,
+            "velocity": 0.32,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 42,
+            "velocity": 0.68,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.51,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 42,
+            "velocity": 0.6,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 2
+          },
+          {
+            "note": 42,
+            "velocity": 0.73,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.55,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.76,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.56,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 42,
+            "velocity": 0.42,
+            "length": 1,
+            "chance": 0.74,
+            "ratchet": 1
+          }
+        ],
+        [
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.65,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.34,
+            "length": 1,
+            "chance": 0.55,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.67,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.5,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null
+        ],
+        [
+          {
+            "note": 42,
+            "velocity": 0.89,
+            "length": 5,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 37,
+            "velocity": 0.75,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.84,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 42,
+            "velocity": 0.83,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 40,
+            "velocity": 0.72,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null
+        ],
+        [
+          null,
+          {
+            "note": 54,
+            "velocity": 0.9,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 54,
+            "velocity": 0.92,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 57,
+            "velocity": 0.84,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 54,
+            "velocity": 0.67,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 54,
+            "velocity": 0.95,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "note": 73,
+            "velocity": 0.86,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 76,
+            "velocity": 0.68,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 78,
+            "velocity": 0.94,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 76,
+            "velocity": 0.63,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 73,
+            "velocity": 0.86,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 71,
+            "velocity": 0.68,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 69,
+            "velocity": 0.75,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          {
+            "note": 81,
+            "velocity": 0.53,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 73,
+            "velocity": 0.6,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 78,
+            "velocity": 0.64,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 73,
+            "velocity": 0.64,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 78,
+            "velocity": 0.46,
+            "length": 1,
+            "chance": 0.74,
+            "ratchet": 1
+          }
+        ]
+      ]
+    },
+    {
+      "lanes": [
+        [
+          {
+            "note": 36,
+            "velocity": 0.97,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 36,
+            "velocity": 0.86,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 36,
+            "velocity": 0.9,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 36,
+            "velocity": 0.64,
+            "length": 1,
+            "chance": 0.7,
+            "ratchet": 1
+          }
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 38,
+            "velocity": 0.31,
+            "length": 1,
+            "chance": 0.44,
+            "ratchet": 1
+          },
+          {
+            "note": 38,
+            "velocity": 0.97,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 38,
+            "velocity": 0.37,
+            "length": 1,
+            "chance": 0.63,
+            "ratchet": 1
+          },
+          null,
+          null
+        ],
+        [
+          {
+            "note": 42,
+            "velocity": 0.72,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.5,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.7,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.56,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.72,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 42,
+            "velocity": 0.36,
+            "length": 1,
+            "chance": 0.65,
+            "ratchet": 1
+          },
+          {
+            "note": 42,
+            "velocity": 0.62,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.74,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.57,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 2
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.51,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.68,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.41,
+            "length": 1,
+            "chance": 0.67,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.57,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null
+        ],
+        [
+          {
+            "note": 35,
+            "velocity": 0.92,
+            "length": 4,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 42,
+            "velocity": 0.78,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 35,
+            "velocity": 0.79,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 35,
+            "velocity": 0.89,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 37,
+            "velocity": 0.67,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 40,
+            "velocity": 0.66,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          }
+        ],
+        [
+          null,
+          {
+            "note": 59,
+            "velocity": 0.87,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 57,
+            "velocity": 0.9,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 59,
+            "velocity": 0.78,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 59,
+            "velocity": 0.91,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 57,
+            "velocity": 0.64,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null
+        ],
+        [
+          {
+            "note": 66,
+            "velocity": 0.74,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 69,
+            "velocity": 0.65,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 71,
+            "velocity": 0.87,
+            "length": 4,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 76,
+            "velocity": 0.79,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 73,
+            "velocity": 0.65,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 71,
+            "velocity": 0.81,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 69,
+            "velocity": 0.67,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          {
+            "note": 76,
+            "velocity": 0.62,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 78,
+            "velocity": 0.66,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 73,
+            "velocity": 0.47,
+            "length": 1,
+            "chance": 0.78,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 83,
+            "velocity": 0.56,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 76,
+            "velocity": 0.65,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          }
+        ]
+      ]
+    },
+    {
+      "lanes": [
+        [
+          {
+            "note": 36,
+            "velocity": 1,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 36,
+            "velocity": 0.86,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 36,
+            "velocity": 0.89,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 36,
+            "velocity": 0.76,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 38,
+            "velocity": 0.34,
+            "length": 1,
+            "chance": 0.44,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 38,
+            "velocity": 1,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 38,
+            "velocity": 0.37,
+            "length": 1,
+            "chance": 0.36,
+            "ratchet": 1
+          }
+        ],
+        [
+          {
+            "note": 42,
+            "velocity": 0.75,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.56,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.7,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 42,
+            "velocity": 0.36,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 42,
+            "velocity": 0.6,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 42,
+            "velocity": 0.54,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 2
+          },
+          {
+            "note": 42,
+            "velocity": 0.73,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.55,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.79,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.58,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 42,
+            "velocity": 0.44,
+            "length": 1,
+            "chance": 0.63,
+            "ratchet": 2
+          }
+        ],
+        [
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.65,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.44,
+            "length": 1,
+            "chance": 0.57,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.65,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.51,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null
+        ],
+        [
+          {
+            "note": 33,
+            "velocity": 0.92,
+            "length": 5,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 40,
+            "velocity": 0.78,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 45,
+            "velocity": 0.8,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 33,
+            "velocity": 0.86,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 37,
+            "velocity": 0.71,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null
+        ],
+        [
+          null,
+          {
+            "note": 57,
+            "velocity": 0.93,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 61,
+            "velocity": 0.89,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 57,
+            "velocity": 0.91,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 57,
+            "velocity": 0.72,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 57,
+            "velocity": 0.96,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "note": 69,
+            "velocity": 0.8,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 71,
+            "velocity": 0.66,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 73,
+            "velocity": 0.85,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 76,
+            "velocity": 0.83,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 78,
+            "velocity": 0.94,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 76,
+            "velocity": 0.76,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 73,
+            "velocity": 0.86,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          {
+            "note": 76,
+            "velocity": 0.61,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 81,
+            "velocity": 0.58,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 73,
+            "velocity": 0.68,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 81,
+            "velocity": 0.51,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 76,
+            "velocity": 0.58,
+            "length": 1,
+            "chance": 0.87,
+            "ratchet": 1
+          }
+        ]
+      ]
+    },
+    {
+      "lanes": [
+        [
+          {
+            "note": 36,
+            "velocity": 0.98,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 36,
+            "velocity": 0.84,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 36,
+            "velocity": 0.91,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 36,
+            "velocity": 0.75,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 38,
+            "velocity": 1,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 38,
+            "velocity": 0.4,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 38,
+            "velocity": 0.58,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 2
+          },
+          {
+            "note": 38,
+            "velocity": 0.41,
+            "length": 1,
+            "chance": 0.66,
+            "ratchet": 1
+          }
+        ],
+        [
+          {
+            "note": 42,
+            "velocity": 0.75,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.52,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.7,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.51,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 42,
+            "velocity": 0.44,
+            "length": 1,
+            "chance": 0.61,
+            "ratchet": 1
+          },
+          {
+            "note": 42,
+            "velocity": 0.71,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.64,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.79,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 42,
+            "velocity": 0.42,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 42,
+            "velocity": 0.5,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 2
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.52,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.68,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.52,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.66,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          }
+        ],
+        [
+          {
+            "note": 40,
+            "velocity": 0.9,
+            "length": 4,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 35,
+            "velocity": 0.76,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 40,
+            "velocity": 0.81,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 40,
+            "velocity": 0.83,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 35,
+            "velocity": 0.72,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          {
+            "note": 52,
+            "velocity": 0.86,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 57,
+            "velocity": 0.82,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 52,
+            "velocity": 0.88,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 52,
+            "velocity": 0.83,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 61,
+            "velocity": 0.6,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null
+        ],
+        [
+          {
+            "note": 76,
+            "velocity": 0.86,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 73,
+            "velocity": 0.74,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 71,
+            "velocity": 0.81,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 69,
+            "velocity": 0.72,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 66,
+            "velocity": 0.61,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 64,
+            "velocity": 0.76,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          {
+            "note": 83,
+            "velocity": 0.47,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 76,
+            "velocity": 0.71,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 71,
+            "velocity": 0.64,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 69,
+            "velocity": 0.61,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 71,
+            "velocity": 0.63,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 73,
+            "velocity": 0.68,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          }
+        ]
+      ]
+    },
+    {
+      "lanes": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 42,
+            "velocity": 0.29,
+            "length": 1,
+            "chance": 0.57,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 42,
+            "velocity": 0.34,
+            "length": 1,
+            "chance": 0.63,
+            "ratchet": 1
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.34,
+            "length": 1,
+            "chance": 0.51,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.4,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "note": 45,
+            "velocity": 0.49,
+            "length": 6,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 40,
+            "velocity": 0.43,
+            "length": 4,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "note": 57,
+            "velocity": 0.65,
+            "length": 7,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 61,
+            "velocity": 0.53,
+            "length": 4,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "note": 73,
+            "velocity": 0.89,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 76,
+            "velocity": 0.64,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 78,
+            "velocity": 0.85,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 76,
+            "velocity": 0.61,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 73,
+            "velocity": 0.78,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 71,
+            "velocity": 0.57,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 69,
+            "velocity": 0.74,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "lanes": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          {
+            "note": 42,
+            "velocity": 0.28,
+            "length": 1,
+            "chance": 0.7,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          {
+            "note": 45,
+            "velocity": 0.35,
+            "length": 1,
+            "chance": 0.61,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.42,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "note": 42,
+            "velocity": 0.58,
+            "length": 10,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "note": 54,
+            "velocity": 0.72,
+            "length": 12,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 61,
+            "velocity": 0.4,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 64,
+            "velocity": 0.36,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 66,
+            "velocity": 0.48,
+            "length": 5,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "note": 66,
+            "velocity": 0.78,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 69,
+            "velocity": 0.61,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 71,
+            "velocity": 0.72,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 69,
+            "velocity": 0.51,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 66,
+            "velocity": 0.74,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 73,
+            "velocity": 0.5,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "lanes": [
+        [
+          {
+            "note": 36,
+            "velocity": 0.8,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 36,
+            "velocity": 0.69,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 38,
+            "velocity": 0.7,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 38,
+            "velocity": 0.39,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          {
+            "note": 42,
+            "velocity": 0.42,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.48,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.55,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.59,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.58,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.62,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.67,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 42,
+            "velocity": 0.35,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 2
+          }
+        ],
+        [
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.47,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.42,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.56,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 45,
+            "velocity": 0.44,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null
+        ],
+        [
+          {
+            "note": 35,
+            "velocity": 0.7,
+            "length": 6,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 42,
+            "velocity": 0.62,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 35,
+            "velocity": 0.78,
+            "length": 4,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          {
+            "note": 59,
+            "velocity": 0.68,
+            "length": 5,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "note": 57,
+            "velocity": 0.7,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 59,
+            "velocity": 0.81,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          {
+            "note": 64,
+            "velocity": 0.54,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 66,
+            "velocity": 0.61,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 69,
+            "velocity": 0.65,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 71,
+            "velocity": 0.7,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "note": 76,
+            "velocity": 0.77,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 78,
+            "velocity": 0.63,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 76,
+            "velocity": 0.7,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 71,
+            "velocity": 0.65,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 78,
+            "velocity": 0.58,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 76,
+            "velocity": 0.66,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null
+        ]
+      ]
+    },
+    {
+      "lanes": [
+        [
+          {
+            "note": 36,
+            "velocity": 0.9,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 36,
+            "velocity": 0.84,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 36,
+            "velocity": 0.93,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "note": 38,
+            "velocity": 0.48,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 38,
+            "velocity": 0.51,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 38,
+            "velocity": 0.56,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 38,
+            "velocity": 0.61,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 38,
+            "velocity": 0.72,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 38,
+            "velocity": 0.57,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 38,
+            "velocity": 0.65,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 38,
+            "velocity": 0.72,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 38,
+            "velocity": 0.81,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 2
+          },
+          {
+            "note": 38,
+            "velocity": 0.92,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 2
+          },
+          null,
+          null
+        ],
+        [
+          {
+            "note": 42,
+            "velocity": 0.68,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.52,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.73,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.63,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.78,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.58,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 2
+          },
+          null,
+          {
+            "note": 42,
+            "velocity": 0.82,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.52,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.58,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 45,
+            "velocity": 0.63,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "note": 37,
+            "velocity": 0.78,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 40,
+            "velocity": 0.79,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 37,
+            "velocity": 0.88,
+            "length": 3,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 49,
+            "velocity": 0.86,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          {
+            "note": 61,
+            "velocity": 0.75,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 52,
+            "velocity": 0.84,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null,
+          {
+            "note": 61,
+            "velocity": 0.89,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 61,
+            "velocity": 0.94,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "note": 73,
+            "velocity": 0.72,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 71,
+            "velocity": 0.63,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 69,
+            "velocity": 0.7,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 71,
+            "velocity": 0.79,
+            "length": 2,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 73,
+            "velocity": 0.87,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          {
+            "note": 69,
+            "velocity": 0.74,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 71,
+            "velocity": 0.65,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 73,
+            "velocity": 0.77,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          {
+            "note": 76,
+            "velocity": 0.81,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          {
+            "note": 78,
+            "velocity": 0.72,
+            "length": 1,
+            "chance": 1,
+            "ratchet": 1
+          },
+          null,
+          null,
+          null
+        ]
+      ]
+    }
+  ],
+  "chain": [
+    4,
+    5,
+    6,
+    7,
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    7,
+    4,
+    5,
+    6,
+    7,
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    5
+  ]
+}

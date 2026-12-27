@@ -1,0 +1,25 @@
+name: 提议新功能
+description: 用一段具体的创作流程说明希望改进的地方。
+title: "[提议] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 希望完成的创作任务
+      description: 描述当前的操作步骤、遇到的困难，以及现有的解决办法。
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 设想的操作方式
+      description: 从具体的工程或预设出发，描述操作和希望听到或看到的结果。
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: 如何判断改进有效
+      description: 给出一个能实际验证的场景。若影响离线使用、旧工程或移动端，也请说明。
+    validations:
+      required: true

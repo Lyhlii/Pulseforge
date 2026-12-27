@@ -1,0 +1,58 @@
+name: 报告故障
+description: 记录可以复现的播放、编辑、存储、导入导出或构建问题。
+title: "[故障] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        如果问题可能泄露作品或执行非预期代码，请按仓库根目录的 SECURITY.md 私下报告。
+        公开附件请使用原创的最小示例，并移除路径、个人信息和未发布的作品。
+  - type: input
+    id: version
+    attributes:
+      label: 使用的版本
+      description: 填写发布版本、提交编号或下载日期。
+    validations:
+      required: true
+  - type: dropdown
+    id: entry
+    attributes:
+      label: 使用方式
+      options:
+        - 双击离线 HTML
+        - 本地开发服务器
+        - 托管网页
+        - 命令行、构建或测试
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 系统与运行环境
+      description: 写明系统和浏览器版本。命令行问题请附 Node.js 与 npm 版本。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 如何复现
+      description: 从内置预设或空工程开始。生成问题请提供种子和参数，音频问题请注明播放模式、片段、速度和采样率。
+      placeholder: |
+        1. 打开 Neon Drift
+        2. 选择片段 B
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际发生了什么
+      description: 描述出现的现象、频率和错误提示。可以附简短的脱敏日志。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期表现
+    validations:
+      required: true
