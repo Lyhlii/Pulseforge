@@ -15,6 +15,7 @@ const RADIO = 'Night-Radio.html';
 // that a local file (particularly a song, screenshot or stylesheet) is public.
 const paths = (dir, ...names) => names.join(' ').trim().split(/\s+/).map(name => dir + name);
 export const SOURCES = [
+  ...paths('session/', 'build.mjs sample.mjs editor.html editor.css editor.js engine.js format.js listener.html README.md test.mjs'),
   ...paths('', '.gitattributes .gitignore CONTRIBUTING.md LICENSE package-lock.json package.json README.en.md README.md SECURITY.md THIRD_PARTY.md'),
   ...paths('.github/', 'ISSUE_TEMPLATE/bug.yml ISSUE_TEMPLATE/feature.yml pull_request_template.md workflows/ci.yml'),
   ...paths('licenses/', 'fflate.txt fonts-OFL-1.1.txt lucide.txt'),

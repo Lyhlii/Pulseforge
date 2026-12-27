@@ -37,6 +37,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
+      - name: Test and build Session
+        run: |
+          node --test session/test.mjs
+          node session/build.mjs
       - name: Install Playwright Chromium and system libraries
         if: runner.os == 'Linux'
         run: npx playwright install --with-deps chromium

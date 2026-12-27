@@ -4,6 +4,12 @@
 
 把一首歌做成可以拆开听、改着玩的网页。Pulseforge 是一台离线八轨音乐工作站，打开一个 HTML 文件就能写鼓点、弹旋律、排整曲。音色由浏览器实时合成，编辑和导出都在本机完成。
 
+[打开工作站](https://pulseforge-sessions.robust-cove-1169.chatgpt.site/Pulseforge) · [试听十首歌](https://pulseforge-sessions.robust-cove-1169.chatgpt.site/Night-Radio) · [下载发行版](https://github.com/Lyhlii/Pulseforge/releases)
+
+**已有录音？** 在 [Pulseforge Session](https://pulseforge-sessions.robust-cove-1169.chatgpt.site/Session) 加入自己的 MP3、WAV 和封面，做一份最多 10 首歌的歌单，或把一首歌的最多 8 路分轨做成互动播放器。点击导出即可在本地生成单个 HTML。分享会带出原始音频、静音轨及元数据。请使用有权分享的片段。[制作器源码、容量限制和构建方法](session/README.md)。
+
+**想给新歌定制页面？** 戴上耳机，在 [《潮汐来信》互动试听](https://pulseforge-sessions.robust-cove-1169.chatgpt.site/) 关掉鼓组，再尝试只留下贝斯与和声。页面设计、制作和上线协助可在 [定制报价页](https://pulseforge-sessions.robust-cove-1169.chatgpt.site/#pricing) 咨询。工作站和制作器均可免费使用。
+
 ![Pulseforge 工作台。左侧是八条彩色音轨和十六步网格，右侧是封面和音色旋钮，下方是整首歌的编曲](docs/studio.png)
 
 ## 打开就能玩

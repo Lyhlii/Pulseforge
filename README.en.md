@@ -4,6 +4,12 @@
 
 Pulseforge is an eight-track groovebox that runs offline in a single HTML file. Draw a beat, play a bass line or paste a score as text. Share a stereo mix, individual tracks or an interactive album that listeners can remix in their browser. Web Audio synthesizes every sound on the device.
 
+[Open the studio](https://pulseforge-sessions.robust-cove-1169.chatgpt.site/Pulseforge) · [Play Night Radio](https://pulseforge-sessions.robust-cove-1169.chatgpt.site/Night-Radio) · [Download releases](https://github.com/Lyhlii/Pulseforge/releases)
+
+**Already have recordings?** Use [Pulseforge Session](https://pulseforge-sessions.robust-cove-1169.chatgpt.site/Session) to turn up to ten MP3 or WAV tracks, or up to eight synchronized stems for a single song, into an offline HTML player. Audio is processed on your device. The exported file contains the original recordings, including muted stems and embedded metadata. Only include audio you can share. See the [source and limits](session/README.md) in Chinese.
+
+Try dropping the drums in [Tidal Letter](https://pulseforge-sessions.robust-cove-1169.chatgpt.site/?lang=en). Both music tools are free and open source. For custom page design and launch assistance, see [service pricing](https://pulseforge-sessions.robust-cove-1169.chatgpt.site/?lang=en#pricing).
+
 ![Pulseforge studio showing the eight-track sequencer, instrument controls and song arrangement](docs/studio.png)
 
 ## Open the studio

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+@@CSP@@
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulseforge Session · 试听页制作器</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1><svg viewBox="0 0 34 32" width="34" height="32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.6"><path d="M3 14v4m7-11v18m7-22v26m7-19v12m7-9v6"/></svg> Pulseforge <span>Session</span></h1>
+  <div class="actions"><button id="preview" disabled><i data-icon="eye"></i>预览</button><button class="primary" id="save" disabled><i data-icon="down"></i>导出试听页</button></div>
+</div></header>
+<main class="wrap">
+  <div class="intro"><h2>制作试听页</h2><span class="local">本地处理 · 无需上传</span></div>
+  <div class="layout">
+    <section class="info">
+      <div id="art">
+        <div class="disc"></div>
+        <button id="sleeve" aria-label="选择封面">
+          <div class="sun"></div><div class="sea"></div><div class="orbit"></div>
+          <span class="sticker">PF / SESSION</span><span class="edition">01</span>
+          <img alt="" id="cover" hidden>
+          <span class="change"><i data-icon="image"></i><span id="choose">添加封面</span></span>
+        </button>
+      </div>
+      <div class="hint">JPG / PNG · 最大 5 MiB<button id="clear" hidden>移除封面</button></div>
+      <input type="file" id="picture" accept=".jpg,.jpeg,.png" hidden>
+      <label>作品名称<input id="title" type="text" maxlength="60" placeholder="输入歌曲或专辑名称" dir="auto"></label>
+      <label>艺人<input id="artist" type="text" maxlength="60" placeholder="艺人或制作人" dir="auto"></label>
+    </section>
+    <section class="panel">
+      <div class="modes" role="group" aria-label="试听方式">
+        <button id="playlist" aria-pressed="true"><i data-icon="list"></i>单曲 / 歌单</button>
+        <button id="stems" aria-pressed="false"><i data-icon="sliders"></i>分轨混音</button>
+      </div>
+      <p id="guide"></p>
+      <div id="rows"></div>
+      <button id="drop">
+        <b><i data-icon="plus"></i></b><strong>添加音频</strong>
+        <span id="dropHint">拖入或点击选择 MP3 / WAV</span>
+      </button>
+      <input type="file" accept=".mp3,.wav" multiple id="files" hidden>
+      <div id="meta"></div>
+      <div class="player">
+        <button id="play" class="primary" aria-label="播放" disabled><i data-icon="play"></i></button>
+        <div><div class="song"><strong id="current">试听</strong><span id="clock">0:00 / 0:00</span></div>
+          <div id="wave"><canvas></canvas><input id="seek" type="range" min="0" max="1000" aria-label="播放位置" value="0" disabled></div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <aside><i data-icon="info"></i><span>分享 HTML 会一并交付原始音频，包括静音轨及文件中的元数据。请确认有权分享，关闭前请导出。</span></aside>
+</main>
+<div role="status" id="notice" hidden></div>
+<script>@@SESSION_ENGINE@@</script>
+<script>@@FORMAT@@</script>
+<script type="application/json" id="template">@@PLAYER@@</script>
+<script>@@EDITOR@@</script>
+</body>
+</html>
